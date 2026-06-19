@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background-color: #DCD6F7;
+    font-family: "Lexend Exa", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.mainBX{
+    height: 100vh;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    gap:-20px
+
+   
+}
+.mainBX h1{
+   
+    font-size: 40px;
+    color:white
+   
+} 
+.mainBX h1 span{
+    color:#E93B81;
+   
+    
+}
+textarea{
+    height: 300px;
+    width: 700px;
+    margin: 40px 0;
+    border: 5px solid #1B262C;
+    border-radius:10px;
+    font-size: 20px;
+    background-color: rgba(47, 160, 132, 0.3);
+    color: #061E29;
+    padding: 10px;
+    
+    appearance: none;
+    resize: none;
+      font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    
+}
+textarea::placeholder{
+    font-size: 25px;
+    color:white;
+    appearance: none;
+   
+}
+
+.row{
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    grid-area: 20px;
+}
+button{
+    margin-left: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 40px;
+    background-color: #F13E93;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    font-size: 16px;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+}
+button:hover{
+    width:155px;
+    height:55px;
+
+}
+button i {
+    display: inline-block;
+    width: 20px;
+    margin-right: 10px;
+    transition: 0.3s ease;
+    
+    
+}
+select{
+    flex: 1;
+   padding: 0 20px;
+    border-radius: 35px;
+    /* border: none; */
+    outline: none;
+    appearance: none;
+    background-image: url(images/dropdown.png);
+    background-size: 15px;
+     background-position-x: calc(100% - 20px);
+      background-position-y: calc(100% - 20px);
+    background-repeat: no-repeat;
+    background-color:#162E93;
+    color: #fff;
+}
+
+#btnText{
+        text-decoration: none;
+        background-color: transparent;
+     }
